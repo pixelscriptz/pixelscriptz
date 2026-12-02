@@ -1,10 +1,8 @@
 💫 About Me:
 
 - 👋 Hi, I’m @logicjokerz
-- 👀 I’m interested in ... Termux , Linux
-- ❤️📱📱 I'm love Earning Money From Many Device   
-- 📫 How to reach me ...
-  - [Twitter](https://x.com/logicjokerz)
+- 👀 I’m interested in ... Termux , Linux 
+- ❤️📱📱 I'm love Earning Money From Many Device
 - 🤖 Make Money From Bot or Script (Do Your Own Risk)
 
 
